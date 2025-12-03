@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:service",
+ "creation": "2025-09-24 07:42:32.979509",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service",
+  "auto_commission",
+  "income_formula",
+  "commission_formula",
+  "admin_formula",
+  "cwl_formula",
+  "airtime_formula",
+  "cash_in_formula",
+  "cash_out_formula",
+  "international_cash_in_formula",
+  "international_cash_out_formula"
+ ],
+ "fields": [
+  {
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "income_formula",
+   "fieldtype": "Code",
+   "label": "Income formula"
+  },
+  {
+   "fieldname": "commission_formula",
+   "fieldtype": "Code",
+   "label": "Commission formula"
+  },
+  {
+   "fieldname": "admin_formula",
+   "fieldtype": "Code",
+   "label": "Admin formula"
+  },
+  {
+   "fieldname": "cwl_formula",
+   "fieldtype": "Code",
+   "label": "Cwl formula"
+  },
+  {
+   "fieldname": "airtime_formula",
+   "fieldtype": "Code",
+   "label": "Airtime Formula"
+  },
+  {
+   "fieldname": "cash_in_formula",
+   "fieldtype": "Code",
+   "label": "Cash In Formula"
+  },
+  {
+   "fieldname": "cash_out_formula",
+   "fieldtype": "Code",
+   "label": "Cash Out Formula"
+  },
+  {
+   "fieldname": "international_cash_in_formula",
+   "fieldtype": "Code",
+   "label": "International Cash In Formula "
+  },
+  {
+   "fieldname": "international_cash_out_formula",
+   "fieldtype": "Code",
+   "label": "International Cash Out Formula"
+  },
+  {
+   "default": "o",
+   "fieldname": "auto_commission",
+   "fieldtype": "Check",
+   "label": "Allow Auto Commission Update"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-13 11:09:50.929701",
+ "modified_by": "Administrator",
+ "module": "Money Transfer Agency",
+ "name": "MTA Service",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

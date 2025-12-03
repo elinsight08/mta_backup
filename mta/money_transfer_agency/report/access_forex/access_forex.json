@@ -1,0 +1,37 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2025-09-29 08:14:24.187281",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2025-09-29 08:14:24.187281",
+ "modified_by": "Administrator",
+ "module": "Money Transfer Agency",
+ "name": "Access Forex",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "MTA Transactions",
+ "report_name": "Access Forex",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Till Operator"
+  },
+  {
+   "role": "All"
+  },
+  {
+   "role": "Super Admin"
+  }
+ ],
+ "timeout": 0
+}

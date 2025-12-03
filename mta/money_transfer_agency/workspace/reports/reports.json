@@ -1,0 +1,137 @@
+{
+ "app": "mta",
+ "charts": [],
+ "content": "[{\"id\":\"8bw_PhFaQb\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Reports</span>\",\"col\":12}},{\"id\":\"mGwHM39Cpt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"World Remit\",\"col\":3}},{\"id\":\"ky_uPn0iM7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Mama Money\",\"col\":3}},{\"id\":\"lJ-P1V-P6T\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Ria\",\"col\":3}},{\"id\":\"9i0xckRpR5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Ecocash\",\"col\":3}},{\"id\":\"30BXYv6WFt\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"InnBucks\",\"col\":3}},{\"id\":\"WXfgT0TNxa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Omari\",\"col\":3}},{\"id\":\"eHc1Mg1e4t\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Access Forex\",\"col\":3}},{\"id\":\"WnaWKQr5Gw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tx Money Transfer\",\"col\":3}},{\"id\":\"y72jz156kY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Consolidated Income\",\"col\":3}},{\"id\":\"ZL6QgEHeC5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Smile Cash Report\",\"col\":3}},{\"id\":\"r4xRaTixlF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"E Float Balance\",\"col\":3}},{\"id\":\"7jLu-8IZXw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Steward Remit\",\"col\":3}},{\"id\":\"36S3RYhhzz\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quest Report\",\"col\":3}}]",
+ "creation": "2025-09-29 08:16:38.333852",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "chart",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Reports",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2025-11-01 20:30:03.620665",
+ "modified_by": "Administrator",
+ "module": "Money Transfer Agency",
+ "name": "Reports",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 67.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "World Remit",
+   "link_to": "World Remit",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Quest Report",
+   "link_to": "Quest Report",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Steward Remit",
+   "link_to": "Steward Remit",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Smile Cash Report",
+   "link_to": "Smile Cash",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "E Float Balance",
+   "link_to": "E Float At Till Level",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Mama Money",
+   "link_to": "Mama Money",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Ria",
+   "link_to": "Ria",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Ecocash",
+   "link_to": "Ecocash",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "InnBucks",
+   "link_to": "InnBucks",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Omari",
+   "link_to": "Omari",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Access Forex",
+   "link_to": "Access Forex",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Tx Money Transfer",
+   "link_to": "Tx Money Transfer",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Consolidated Income",
+   "link_to": "Consolidated Income",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  }
+ ],
+ "title": "Reports",
+ "type": "Workspace"
+}
